@@ -74,7 +74,7 @@ jobs:
         "verbose=$($verbose | ConvertTo-Json -Compress)" >> $Env:GITHUB_OUTPUT
 
   run-test:
-    uses: smdn/workflows-dotnet/.github/workflows/test.yml@99535f4de918d69d51a15f5af1d449b7813192bc # test/v1.11.0
+    uses: smdn/workflows-dotnet/.github/workflows/test.yml@174b4599704fa08332c66bbd0b73bdc7858ae65f # test/v1.12.0
     permissions:
       contents: read
     needs: prerequisites
