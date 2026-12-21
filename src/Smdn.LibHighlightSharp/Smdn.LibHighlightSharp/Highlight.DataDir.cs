@@ -75,7 +75,11 @@ partial class Highlight {
     var suffix = Path.GetExtension(inputFilePath);
 
 #if SYSTEM_STRING_STARTSWITH_CHAR
+#if NET11_0_OR_GREATER
+    if (suffix.StartsWith('.', StringComparison.Ordinal))
+#else
     if (suffix.StartsWith('.'))
+#endif
 #else
     if (suffix.StartsWith(".", StringComparison.Ordinal))
 #endif
