@@ -7,6 +7,13 @@ include config.mk
 MINGW_INCLUDE_DIR_BOOST = $(MINGW_INCLUDE_DIR)boost
 LUA_ZIP_WINDOWS_X64 = lua-$(LUA_VERSION_WINDOWS)_Win64_dllw6_lib.zip
 LUA_DLL_WINDOWS_X64 = $(MINGW_LUA_DLL_DIR_WINDOWS_X64)$(MINGW_LUA_DLL_FILENAME)
+UNZIP_CMD := $(shell \
+  win_root="$${SystemRoot:-$${SYSTEMROOT:-$${WINDIR}}}"; \
+  if [ -n "$$win_root" ]; then \
+    printf '"%s/System32/tar.exe" -xf' "$$win_root"; \
+  else \
+    echo 'unzip'; \
+  fi)
 
 restore-deps: restore-deps-win-x64
 
@@ -25,8 +32,7 @@ $(LUA_DLL_WINDOWS_X64):
 
 	cd $(MINGW_LUA_DLL_DIR_WINDOWS_X64) && \
 	  curl --no-progress-meter --silent --show-error --output ${LUA_ZIP_WINDOWS_X64} --location https://sourceforge.net/projects/luabinaries/files/$(LUA_VERSION_WINDOWS)/Windows%20Libraries/Dynamic/$(LUA_ZIP_WINDOWS_X64)/download && \
-	  win_root="$${SystemRoot:-$${SYSTEMROOT:-$${WINDIR:-/c/Windows}}}"; \
-	  "$$win_root/System32/tar.exe" -xf ${LUA_ZIP_WINDOWS_X64}
+	  $(UNZIP_CMD) ${LUA_ZIP_WINDOWS_X64}
 
 copy-runtime-deps: copy-runtime-deps-win-x64
 
