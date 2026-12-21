@@ -81,7 +81,7 @@ on:
 jobs:
   run-tests-dotnet:
     name: Run .NET tests
-    uses: smdn/workflows-dotnet/.github/workflows/test.yml@174b4599704fa08332c66bbd0b73bdc7858ae65f # test/v1.12.0
+    uses: smdn/workflows-dotnet/.github/workflows/test.yml@2fd4cf9dcc2ca2e1c604d54d95a4be2e9e3aaad4 # test/v1.12.1
     permissions:
       contents: read
     with:
