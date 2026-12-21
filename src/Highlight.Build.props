@@ -19,7 +19,7 @@ SPDX-License-Identifier: MIT
     <Highlight_NameWithVersion>highlight-$(Highlight_SourceVersionMajorMinor)</Highlight_NameWithVersion>
     <Highlight_DisplayNameWithVersion>Highlight v$(Highlight_SourceVersionMajorMinor)</Highlight_DisplayNameWithVersion>
     <Highlight_DllFileVersion>$(Highlight_SourceVersionMajorMinor).0.0</Highlight_DllFileVersion>
-    <Highlight_ProjectUrl>http://andre-simon.de/doku/highlight/en/highlight.php</Highlight_ProjectUrl>
+    <Highlight_ProjectUrl>https://gitlab.com/saalen/highlight</Highlight_ProjectUrl>
     <Highlight_SourceRepoUrl>https://gitlab.com/saalen/highlight.git</Highlight_SourceRepoUrl>
     <Highlight_SourceRootDirectory>$(Highlight_MakefileDirectory)$(Highlight_NameWithVersion)\</Highlight_SourceRootDirectory>
     <Highlight_SourceLangDefsDirectory>$(Highlight_SourceRootDirectory)langDefs\</Highlight_SourceLangDefsDirectory>

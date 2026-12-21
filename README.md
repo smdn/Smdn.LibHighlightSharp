@@ -4,7 +4,7 @@
 [![CodeQL](https://github.com/smdn/Smdn.LibHighlightSharp/actions/workflows/codeql-analysis.yml/badge.svg?branch=main)](https://github.com/smdn/Smdn.LibHighlightSharp/actions/workflows/codeql-analysis.yml)
 
 # Smdn.LibHighlightSharp
-[Smdn.LibHighlightSharp](src/Smdn.LibHighlightSharp/) is a wrapper library for using André Simon's [Highlight](http://andre-simon.de/doku/highlight/en/highlight.php), the syntax highlighter, on .NET.
+[Smdn.LibHighlightSharp](src/Smdn.LibHighlightSharp/) is a wrapper library for using André Simon's [Highlight](https://gitlab.com/saalen/highlight), the syntax highlighter, on .NET.
 
 This package provides wrapper classes that make Highlight easy to handle from C#/VB.NET. This package depends on the package `Smdn.LibHighlightSharp.Bindings` described below to use native libraries of Highlight.
 
@@ -680,7 +680,7 @@ This software is licensed under [the GNU General Public License v3.0](./COPYING.
 This software uses the following components.
 
 ## Highlight
-The bundled file copied or generated from [Highlight](http://andre-simon.de/doku/highlight/en/highlight.php) is licensed under the GNU General Public License v3.0 (see [COPYING.txt](./COPYING.txt)).
+The bundled file copied or generated from [Highlight](https://gitlab.com/saalen/highlight) is licensed under the GNU General Public License v3.0 (see [COPYING.txt](./COPYING.txt)).
 
 - Source: https://gitlab.com/saalen/highlight.git
 
