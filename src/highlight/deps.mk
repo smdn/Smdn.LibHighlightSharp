@@ -25,7 +25,8 @@ $(LUA_DLL_WINDOWS_X64):
 
 	cd $(MINGW_LUA_DLL_DIR_WINDOWS_X64) && \
 	  curl --no-progress-meter --silent --show-error --output ${LUA_ZIP_WINDOWS_X64} --location https://sourceforge.net/projects/luabinaries/files/$(LUA_VERSION_WINDOWS)/Windows%20Libraries/Dynamic/$(LUA_ZIP_WINDOWS_X64)/download && \
-	  unzip ${LUA_ZIP_WINDOWS_X64}
+	  win_root="$${SystemRoot:-$${SYSTEMROOT:-$${WINDIR:-/c/Windows}}}"; \
+	  "$$win_root/System32/tar.exe" -xf ${LUA_ZIP_WINDOWS_X64}
 
 copy-runtime-deps: copy-runtime-deps-win-x64
 
