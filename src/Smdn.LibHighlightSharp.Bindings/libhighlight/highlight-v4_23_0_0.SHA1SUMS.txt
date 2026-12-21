@@ -1,0 +1,2 @@
+e314bf19eeab0265cf01aabb6adb0fc221523e8a *../runtimes/ubuntu.26.04-x64/native/libhighlight-v4_23_0_0.so
+61d20aaea80a498f47b7b6c677993db114e8845e *../runtimes/win-x64/native/highlight-v4_23_0_0.dll
