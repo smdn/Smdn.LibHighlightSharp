@@ -20,7 +20,7 @@ on:
 jobs:
   run-publish-release-target:
     name: Publish release target ${{ github.head_ref }}
-    uses: smdn/workflows-dotnet/.github/workflows/publish-release-target.yml@5a16cc200e4c96d19996bf6fb47c3739ac6413de # release-target/v1.19.0
+    uses: smdn/workflows-dotnet/.github/workflows/publish-release-target.yml@623de765fbb3496504e89f104bc105d1afb5a11e # release-target/v1.19.1
     permissions:
       actions: read
       contents: write

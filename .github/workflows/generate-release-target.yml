@@ -26,7 +26,7 @@ on:
 jobs:
   run-generate-release-target:
     name: Generate release target ${{ inputs.release_target_tag_name || github.ref_name }}
-    uses: smdn/workflows-dotnet/.github/workflows/generate-release-target.yml@623de765fbb3496504e89f104bc105d1afb5a11e # release-target@623de765fbb3496504e89f104bc105d1afb5a11e
+    uses: smdn/workflows-dotnet/.github/workflows/generate-release-target.yml@623de765fbb3496504e89f104bc105d1afb5a11e # release-target/v1.19.1
     permissions:
       contents: write
       pull-requests: write
