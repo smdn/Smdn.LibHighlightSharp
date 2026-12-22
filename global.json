@@ -5,7 +5,7 @@
     "allowPrerelease": false
   },
   "msbuild-sdks": {
-    "Smdn.MSBuild.ProjectAssets.Common": "1.7.3",
+    "Smdn.MSBuild.ProjectAssets.Common": "1.7.4",
     "Smdn.MSBuild.ProjectAssets.Library": "1.18.2"
   },
   "test": {
